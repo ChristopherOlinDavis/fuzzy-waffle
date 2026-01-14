@@ -1,0 +1,44 @@
+
+> next-business-template@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.5
+  - Experiments (use with caution):
+    · instrumentationHook
+
+   Creating an optimized production build ...
+[@sentry/nextjs] The Sentry SDK has enabled source map generation for your Next.js app. If you don't want to serve Source Maps to your users, either set the `sourcemaps.deleteSourcemapsAfterUpload` option to true, or manually delete the source maps after the build. In future Sentry SDK versions `sourcemaps.deleteSourcemapsAfterUpload` will default to `true`. If you do not want to generate and upload sourcemaps, set the `sourcemaps.disable` option in `withSentryConfig()`.
+ ⚠ For production Image Optimization with Next.js, the optional 'sharp' package is strongly recommended. Run 'npm i sharp', and Next.js will use it automatically for Image Optimization.
+Read more: https://nextjs.org/docs/messages/sharp-missing-in-production
+
+🌼   daisyUI 4.12.24
+├─ ✔︎ 2 themes added		https://daisyui.com/docs/themes
+╰─ ❤︎ Support daisyUI project:	https://opencollective.com/daisyui
+
+Failed to compile.
+
+./app/globals.css
+Module not found: Can't resolve 'tailwindcss'
+
+https://nextjs.org/docs/messages/module-not-found
+
+Import trace for requested module:
+./app/globals.css
+
+./app/globals.css
+Error: Can't resolve 'tailwindcss'
+    at finishWithoutResolve (/Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:192542)
+    at /Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:193439
+    at /Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:194068
+    at eval (eval at create (/Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:13:28858), <anonymous>:16:1)
+    at /Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:194068
+    at eval (eval at create (/Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:13:28858), <anonymous>:27:1)
+    at /Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:176872
+    at /Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:194068
+    at eval (eval at create (/Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:13:28858), <anonymous>:16:1)
+    at /Users/chris/Projects/NextBusinessTemplate/node_modules/next/dist/compiled/webpack/bundle5.js:1:209682
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+> Build failed because of webpack errors
